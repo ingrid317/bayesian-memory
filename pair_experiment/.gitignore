@@ -1,0 +1,18 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Conversation-derived data and generated experiment outputs
+pilot_labels.json
+astra/
+pilot/
+uncertainty_beta19/

@@ -1,0 +1,21 @@
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local Python environments and caches
+**/.venv/
+**/venv/
+**/__pycache__/
+*.py[cod]
+
+# Conversation-derived data and generated experiment outputs
+wildfb_test/conversation_analysis/
+wildfb_test/lexical_annotation*.jsonl
+wildfb_test/filtering_config.json
+pair_experiment/pilot_labels.json
+pair_experiment/astra/
+pair_experiment/pilot/
+pair_experiment/uncertainty_beta19/

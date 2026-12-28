@@ -1,0 +1,38 @@
+[
+  {
+    "observation_id": "synthetic-1",
+    "from_expression": "discuss",
+    "to_expression": "negotiate",
+    "context": "Supplier pricing",
+    "evidence": "I meant negotiate the price.",
+    "evidence_type": "synthetic_explicit_clarification",
+    "eligible_for_used_wrong_score": true
+  },
+  {
+    "observation_id": "synthetic-2",
+    "from_expression": "discuss",
+    "to_expression": "negotiate",
+    "context": "Salary adjustment",
+    "evidence": "I meant negotiate my salary.",
+    "evidence_type": "synthetic_explicit_clarification",
+    "eligible_for_used_wrong_score": true
+  },
+  {
+    "observation_id": "synthetic-1",
+    "from_expression": "discuss",
+    "to_expression": "negotiate",
+    "context": "Supplier pricing",
+    "evidence": "I meant negotiate the price.",
+    "evidence_type": "synthetic_explicit_clarification",
+    "eligible_for_used_wrong_score": true
+  },
+  {
+    "observation_id": "synthetic-3",
+    "from_expression": "discuss",
+    "to_expression": "debate",
+    "context": "Classroom discussion",
+    "evidence": "I meant debate the proposal.",
+    "evidence_type": "synthetic_explicit_clarification",
+    "eligible_for_used_wrong_score": true
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "provider": "openrouter",
+  "base_url": "https://openrouter.ai/api/v1",
+  "api_key_env": "OPENROUTER_API_KEY",
+  "model": "REPLACE_WITH_OPENROUTER_MODEL_ID",
+  "sample_size": 2,
+  "input": "conversation_analysis/reconstructed_conversations.json",
+  "output": "lexical_annotations.jsonl",
+  "failures": "lexical_annotation_failures.jsonl",
+  "prompt_file": null,
+  "timeout": 90
+}
